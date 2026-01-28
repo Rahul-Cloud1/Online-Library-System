@@ -12,22 +12,32 @@ A modern, responsive web application for browsing, adding, and managing books on
 - State management with Redux Toolkit
 - Routing with React Router
 
+## Screenshots
+
+![Home Page](public/screenshot-home.png)
+![Browse Books](public/screenshot-browse.png)
+
+## Getting Started
+
+### Prerequisites
+- Node.js (v16 or above recommended)
+- npm
 
 ### Installation
 
 1. Clone the repository:
-	```bash
-	git clone https://github.com/Rahul-Cloud1/Online-Library-System.git
-	cd Online-Library-System/online-library
-	```
+  ```bash
+  git clone https://github.com/Rahul-Cloud1/Online-Library-System.git
+  cd Online-Library-System/online-library
+  ```
 2. Install dependencies:
-	```bash
-	npm install
-	```
+  ```bash
+  npm install
+  ```
 3. Start the development server:
-	```bash
-	npm run dev
-	```
+  ```bash
+  npm run dev
+  ```
 4. Open your browser and go to `http://localhost:5173` (or the port shown in your terminal).
 
 ## Project Structure
@@ -57,3 +67,10 @@ A modern, responsive web application for browsing, adding, and managing books on
 
 ## Contributing
 Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
+
+## License
+This project is licensed under the MIT License.
+
+---
+
+> **Project by Rahul-Cloud1**
