@@ -1,16 +1,59 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Online Library System
 
-Currently, two official plugins are available:
+A modern, responsive web application for browsing, adding, and managing books online. Built with React, Redux Toolkit, and React Router, styled for a beautiful user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Browse books by category or search by title/author
+- View detailed information for each book
+- Add new books to the library
+- Responsive, attractive UI with modern design
+- State management with Redux Toolkit
+- Routing with React Router
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+### Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+	```bash
+	git clone https://github.com/Rahul-Cloud1/Online-Library-System.git
+	cd Online-Library-System/online-library
+	```
+2. Install dependencies:
+	```bash
+	npm install
+	```
+3. Start the development server:
+	```bash
+	npm run dev
+	```
+4. Open your browser and go to `http://localhost:5173` (or the port shown in your terminal).
+
+## Project Structure
+
+```
+/online-library
+  ├── public/
+  ├── src/
+  │   ├── components/
+  │   ├── data/
+  │   ├── pages/
+  │   ├── redux/
+  │   ├── App.jsx
+  │   ├── main.jsx
+  │   └── index.css
+  ├── package.json
+  ├── vite.config.js
+  └── README.md
+```
+
+## Technologies Used
+- React
+- Redux Toolkit
+- React Router DOM
+- Vite
+- Modern CSS
+
+## Contributing
+Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
