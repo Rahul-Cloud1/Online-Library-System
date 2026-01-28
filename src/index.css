@@ -1,37 +1,118 @@
 body {
-  font-family: Arial, sans-serif;
-  background: #f4f6f8;
   margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Roboto', Arial, Helvetica, sans-serif;
+  background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+  color: #22223b;
 }
 
 .navbar {
-  background: #222;
-  color: white;
-  padding: 15px;
+  background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
+  color: #fff;
+  padding: 1rem 2rem;
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.08);
 }
 
 .navbar a {
-  color: white;
-  margin-left: 15px;
+  color: #fff;
+  margin-left: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
   text-decoration: none;
+  transition: color 0.2s;
+}
+.navbar a:hover {
+  color: #e0e7ff;
 }
 
 .container {
-  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
 }
 
-.card-grid {
-  display: flex;
-  gap: 15px;
+.card-grid, .book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
 }
 
 .card {
-  background: white;
-  padding: 15px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(30, 41, 59, 0.08);
+  padding: 1.5rem;
+  margin: 1rem 0;
+  transition: box-shadow 0.2s, transform 0.1s;
+  width: 100%;
+}
+.card:hover {
+  box-shadow: 0 8px 32px rgba(59, 130, 246, 0.13);
+  transform: translateY(-4px) scale(1.01);
+}
+.book-cover {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.08);
+}
+
+.book-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #3730a3;
+}
+
+.book-author {
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 0.5rem;
+}
+
+.book-description {
+  font-size: 0.98rem;
+  color: #334155;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: #3b82f6;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #1d4ed8;
+}
+
+button, .btn {
+  background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
+  color: #fff;
+  border: none;
   border-radius: 6px;
-  width: 200px;
+  padding: 0.6em 1.4em;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.08);
+  transition: background 0.2s, transform 0.1s;
+}
+button:hover, .btn:hover {
+  background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.not-found {
+  text-align: center;
+  font-size: 2rem;
+  color: #ef4444;
+  margin-top: 4rem;
 }
 
 .form input,
